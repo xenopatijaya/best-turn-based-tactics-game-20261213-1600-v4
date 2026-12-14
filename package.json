@@ -1,0 +1,1 @@
+{"license":"MIT","name":"best-turn-based-tactics-game-20261213-1600-v1","private":true,"scripts":{"build":"node main.ts","start":"node serve.ts"},"type":"module","version":"1.0.0"}
